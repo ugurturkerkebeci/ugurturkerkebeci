@@ -1,11 +1,13 @@
 <div align="center">
 
-<!-- Header Banner (Capsule Render - Siber/Karanlık Tema) -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:1e1b4b,100:06b6d4&height=200&section=header&text=U%C4%9Fur%20T%C3%BCrker%20Kebeci&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Systems%20Architect%20%7C%20Full-Stack%20%26%20Zero-Dependency%20Developer&descAlignY=60&descSize=16&animation=fadeIn" width="100%" />
-
-<!-- Dinamik Typing SVG -->
+<!-- Header Banner (Stabil Typing & Minimalist Siber Başlık) -->
+<br/>
 <a href="https://github.com/ugurturkerkebeci">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=650&lines=Building+zero-dependency+storage+engines+%26+low-overhead+systems.;Backend+Architecture+%7C+Embedded+Databases+%7C+AI+Runtimes;Turning+complex+problems+into+clean%2C+minimalist+code." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=34&duration=2500&pause=1500&color=00F0FF&center=true&vCenter=true&width=700&height=65&lines=U%C4%9Fur+T%C3%BCrker+Kebeci;Aldac0x_+/%2F+Systems+Architect" alt="Header SVG" />
+</a>
+
+<a href="https://github.com/ugurturkerkebeci">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=650&height=35&lines=Building+zero-dependency+storage+engines+%26+low-overhead+systems.;Backend+Architecture+%7C+Embedded+Databases+%7C+AI+Runtimes;Turning+complex+problems+into+clean%2C+minimalist+code." alt="Subtitle SVG" />
 </a>
 
 <br/>
@@ -94,7 +96,7 @@ I approach software engineering as **systems architecture and resource optimizat
 ### 📊 GitHub Telemetry
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=ugurturkerkebeci&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f0ff&icon_color=a855f7&text_color=c9d1d9" />
+  <img height="165em" src="https://github-readme-stats-fast.vercel.app/api?username=ugurturkerkebeci&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f0ff&icon_color=a855f7&text_color=c9d1d9" />
   <img height="165em" src="https://github-readme-streak-stats.herokuapp.com/?user=ugurturkerkebeci&theme=tokyonight&hide_border=true&background=0d1117&stroke=1e1b4b&ring=00f0ff&fire=a855f7&currStreakLabel=00f0ff&mode=weekly" />
 </div>
 
@@ -116,5 +118,3 @@ I approach software engineering as **systems architecture and resource optimizat
 <div align="center">
   <sub><code>"Code is the purest form of thought."</code> — <b>Aldac0x_</b></sub>
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1e1b4b,100:090d16&height=100&section=footer" width="100%" />
