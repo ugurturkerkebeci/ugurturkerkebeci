@@ -45,6 +45,26 @@ I approach software engineering as **systems architecture and resource optimizat
       </ul>
     </td>
     <td width="50%" valign="top">
+      <h4 align="center">📄 <a href="https://ozut.online">ÖZÜT AI</a> <code>[Startup Beta]</code></h4>
+      <p align="center"><i>AI-Powered Educational Synthesis & PDF Engine</i></p>
+      <ul>
+        <li>Transforms educational video lectures into structured, double-column A4 study booklets & exams</li>
+        <li>Asynchronous processing queue, local math rendering, and credit quota system</li>
+        <li>Live SaaS beta built on Python/Uvicorn architecture</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4 align="center">🏛️ <a href="https://ittihatarsiv.gt.tc">İttihat Arşiv</a></h4>
+      <p align="center"><i>Late Ottoman & Independence Era Digital Archive</i></p>
+      <ul>
+        <li>Curated historical records, chronologies, and primary sources (1889–1923)</li>
+        <li>Focused on İttihat ve Terakki, Constitutional Era, and National Struggle</li>
+        <li>Lightweight static-first archive architecture</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
       <h4 align="center">🎵 <a href="https://mystica.gt.tc">Mystica SoundLab</a></h4>
       <p align="center"><i>AI-Powered Playlist & Music Experience Platform</i></p>
       <ul>
