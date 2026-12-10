@@ -3,31 +3,31 @@
 <!-- Header Banner (Stabil Typing & Minimalist Siber Başlık) -->
 <br/>
 <a href="https://github.com/ugurturkerkebeci">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=34&duration=2500&pause=1500&color=00F0FF&center=true&vCenter=true&width=700&height=65&lines=U%C4%9Fur+T%C3%BCrker+Kebeci;Aldac0x_+/%2F+Systems+Architect" alt="Header SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=34&duration=2500&pause=1500&color=00F0FF&center=true&vCenter=true&width=700&height=65&lines=U%C4%9Fur+T%C3%BCrker+Kebeci;Aldac0x_+/%2F+Systems+Architect" alt="Uğur Türker Kebeci - Aldac0x_ Systems Architect" />
 </a>
 
 <a href="https://github.com/ugurturkerkebeci">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=650&height=35&lines=Building+zero-dependency+storage+engines+%26+low-overhead+systems.;Backend+Architecture+%7C+Embedded+Databases+%7C+AI+Runtimes;Turning+complex+problems+into+clean%2C+minimalist+code." alt="Subtitle SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=650&height=35&lines=Creator+of+%C3%96Z%C3%9CT+(ozut.online)+%26+MergenDB;Building+zero-dependency+storage+engines+%26+AI+systems.;Backend+Architecture+%7C+Embedded+Databases+%7C+AI+Runtimes" alt="Uğur Türker Kebeci - Creator of ÖZÜT (ozut.online) and MergenDB" />
 </a>
 
 <br/>
 
 <!-- Tek Renk Paletine Uyumlu Rozetler -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-Zero--Dependency%20Systems-00f0ff?style=for-the-badge&logo=gnubash&logoColor=white&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/Architecture-Low--Memory%20%26%20Serverless-a855f7?style=for-the-badge&logo=Serverless&logoColor=white&labelColor=0d1117" />
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Collaborate-10b981?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" />
+  <img src="https://img.shields.io/badge/Focus-Zero--Dependency%20Systems-00f0ff?style=for-the-badge&logo=gnubash&logoColor=white&labelColor=0d1117" alt="Zero-Dependency Systems" />
+  <img src="https://img.shields.io/badge/Architecture-Low--Memory%20%26%20Serverless-a855f7?style=for-the-badge&logo=Serverless&logoColor=white&labelColor=0d1117" alt="Low-Memory and Serverless Architecture" />
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Collaborate-10b981?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="Open to Collaborate" />
 </p>
 
 </div>
 
 ---
 
-### `>_` System Overview // Hakkımda
+### `>_` System Overview // Uğur Türker Kebeci (Aldac0x_)
 
-I approach software engineering as **systems architecture and resource optimization** rather than just assembling frameworks. Focused on building zero-dependency engines, low-memory backends, and high-efficiency web/desktop tools from scratch.
+**Uğur Türker Kebeci** (*Aldac0x_*) is a Systems Architect and Full-Stack Software Developer with over 5 years of experience building zero-dependency storage engines, AI-powered SaaS platforms, and low-overhead web/desktop runtimes from scratch. Creator of **[MergenDB](https://github.com/ugurturkerkebeci/MergenDB)** and **[ÖZÜT (ozut.online)](https://ozut.online)**.
 
-> *Yazılımı hazır kütüphaneleri birbirine bağlamaktan ziyade **sistem mimarisi ve kaynak optimizasyonu** olarak ele alıyorum. Sıfır bağımlılıklı (zero-dependency) veri motorları, düşük bellek tüketimli backend yapıları ve yüksek performanslı web/masaüstü araçları geliştiriyorum.*
+> ***Uğur Türker Kebeci** (Aldac0x_), sıfır bağımlılıklı (zero-dependency) veri motorları, yapay zeka destekli SaaS platformları ve düşük bellek tüketimli backend mimarileri geliştiren bağımsız yazılım geliştirici ve sistem mimarıdır. **[ÖZÜT (ozut.online)](https://ozut.online)** ve **[MergenDB](https://github.com/ugurturkerkebeci/MergenDB)** projelerinin kurucusu ve geliştiricisidir.*
 
 ---
 
@@ -36,27 +36,27 @@ I approach software engineering as **systems architecture and resource optimizat
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4 align="center">🗄️ <a href="https://github.com/ugurturkerkebeci/MergenDB">MergenDB</a></h4>
-      <p align="center"><i>Zero-Dependency Embedded Columnar Database Engine</i></p>
+      <h4 align="center">📄 <a href="https://ozut.online">ÖZÜT (ozut.online)</a> <code>[Live SaaS]</code></h4>
+      <p align="center"><i>AI-Powered Lecture Summary & YKS PDF Booklet Engine</i></p>
       <ul>
-        <li>Pure Python 3 core & Node.js/TypeScript SDK</li>
-        <li>Adaptive encodings & ZoneMap indexing for fast analytical queries</li>
-        <li>Published on PyPI & npm with zero external bloat</li>
+        <li>Developed by <strong>Uğur Türker Kebeci</strong> on Python/Uvicorn architecture</li>
+        <li>Transforms educational video lectures into double-column A4 YKS/TYT/AYT study booklets & worksheets</li>
+        <li>Asynchronous processing queue, local math rendering, and credit quota system</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h4 align="center">📄 <a href="https://ozut.online">ÖZÜT AI</a> <code>[Startup Beta]</code></h4>
-      <p align="center"><i>AI-Powered Educational Synthesis & PDF Engine</i></p>
+      <h4 align="center">🗄️ <a href="https://github.com/ugurturkerkebeci/MergenDB">MergenDB</a> <code>[Open Source]</code></h4>
+      <p align="center"><i>Zero-Dependency Embedded Columnar Database Engine</i></p>
       <ul>
-        <li>Transforms educational video lectures into structured, double-column A4 study booklets & exams</li>
-        <li>Asynchronous processing queue, local math rendering, and credit quota system</li>
-        <li>Live SaaS beta built on Python/Uvicorn architecture</li>
+        <li>Architected by <strong>Uğur Türker Kebeci</strong> with pure Python 3 core & Node.js/TypeScript SDK</li>
+        <li>Adaptive encodings & ZoneMap indexing for fast analytical queries</li>
+        <li>Published on PyPI & npm with zero external bloat</li>
       </ul>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4 align="center">🏛️ <a href="https://ittihatarsiv.gt.tc">İttihat Arşiv</a></h4>
+      <h4 align="center">🏛️ <a href="https://ittihatarsiv.gt.tc">İttihat Arşiv (ittihatarsiv.gt.tc)</a></h4>
       <p align="center"><i>Late Ottoman & Independence Era Digital Archive</i></p>
       <ul>
         <li>Curated historical records, chronologies, and primary sources (1889–1923)</li>
@@ -65,7 +65,7 @@ I approach software engineering as **systems architecture and resource optimizat
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h4 align="center">🎵 <a href="https://mystica.gt.tc">Mystica SoundLab</a></h4>
+      <h4 align="center">🎵 <a href="https://mystica.gt.tc">Mystica SoundLab (mystica.gt.tc)</a></h4>
       <p align="center"><i>AI-Powered Playlist & Music Experience Platform</i></p>
       <ul>
         <li>Automated Spotify playlist synthesis & custom cover generation</li>
@@ -116,25 +116,28 @@ I approach software engineering as **systems architecture and resource optimizat
 ### 📊 GitHub Telemetry
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats-fast.vercel.app/api?username=ugurturkerkebeci&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f0ff&icon_color=a855f7&text_color=c9d1d9" />
-  <img height="165em" src="https://github-readme-streak-stats.herokuapp.com/?user=ugurturkerkebeci&theme=tokyonight&hide_border=true&background=0d1117&stroke=1e1b4b&ring=00f0ff&fire=a855f7&currStreakLabel=00f0ff&mode=weekly" />
+  <img height="165em" src="https://github-readme-stats-fast.vercel.app/api?username=ugurturkerkebeci&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f0ff&icon_color=a855f7&text_color=c9d1d9" alt="Uğur Türker Kebeci GitHub Stats" />
+  <img height="165em" src="https://github-readme-streak-stats.herokuapp.com/?user=ugurturkerkebeci&theme=tokyonight&hide_border=true&background=0d1117&stroke=1e1b4b&ring=00f0ff&fire=a855f7&currStreakLabel=00f0ff&mode=weekly" alt="Uğur Türker Kebeci GitHub Streak" />
 </div>
 
 ---
 
-### 📡 Connect
+### 📡 Connect // Uğur Türker Kebeci
 
 <div align="center">
+  <a href="https://ozut.online">
+    <img src="https://img.shields.io/badge/Web-ozut.online-10b981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="ÖZÜT - ozut.online" />
+  </a>
   <a href="https://github.com/ugurturkerkebeci">
-    <img src="https://img.shields.io/badge/GitHub-ugurturkerkebeci-0d1117?style=for-the-badge&logo=github&logoColor=00f0ff" />
+    <img src="https://img.shields.io/badge/GitHub-ugurturkerkebeci-0d1117?style=for-the-badge&logo=github&logoColor=00f0ff" alt="GitHub - Uğur Türker Kebeci" />
   </a>
   <a href="mailto:turkerkebecioffical@gmail.com">
-    <img src="https://img.shields.io/badge/Email-turkerkebecioffical%40gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=a855f7" />
+    <img src="https://img.shields.io/badge/Email-turkerkebecioffical%40gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=a855f7" alt="Contact Uğur Türker Kebeci" />
   </a>
 </div>
 
 <br/>
 
 <div align="center">
-  <sub><code>"Code is the purest form of thought."</code> — <b>Aldac0x_</b></sub>
+  <sub><code>"Code is the purest form of thought."</code> — <b>Uğur Türker Kebeci (Aldac0x_)</b></sub>
 </div>
